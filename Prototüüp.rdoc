@@ -1,3 +1,12 @@
+Kuvad
+1. Pealeht (vaade foorumitest)
+2. Teemade vaade.
+3. Registreerimise vaade
+4. Sisselogimise aken (popup)
+5. Vaade teema postitustest
+
+Funktsionaalsused
+
 Prioriteet 1
 1. Registreerumine (nimi, salasõna
 2. Sisse logimine
@@ -14,6 +23,8 @@ Prioriteet 2
 2. Teatud tingimustel postituste kustutamine
 3. Püsilink igale postitusele
 4. Vaatamata postitused on esile toodud
+5. Sticky, lukus teemad (postituste olekud)
+6. Spam protection
 
 Prioriteet 3
 1. Uute postituste automaatne laadimine ajaxi abil teema lõppu scrollides
