@@ -1,3 +1,8 @@
+### Igal etapil
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) 
+
 ### Etapp 1 (1n) 15.02	
 * [Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp)
 * [Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2015/vl/spring/Main/Koodirepositoorium)
@@ -29,3 +34,9 @@
 
 ### Etapp 7 (2n) 24.05
 * Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas) 
+* Veebilehitsejate tugi - toetatud veebilehitsejate versioonid peaksid moodustama vähemalt 60% veebilehitsejate levikust [töölaual](http://www.netmarketshare.com/browser-market-share.aspx?qprid=2&qpcustomd=0) ja [mobiilsetes seadmetes](http://www.netmarketshare.com/browser-market-share.aspx?qprid=2&qpcustomd=1)
+* Täispunktide saamiseks peab olema veebilehe kujundus dünaamiliselt kohanduv (testime ka [http://browsershots.org/](http://browsershots.org/)) 
+* Veebilehitseja edasi-tagasi nuppude tugi (ka [Javascriptiga uuendatud lehtede korra](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)) 
+* [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+* [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+* Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka [Javascriptita](https://courses.cs.ut.ee/2015/vl/spring/Main/Noscript) (käitumine võib erineda javascripti toe korral käitumisest) 
