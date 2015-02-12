@@ -2,7 +2,7 @@
 [Teine versioon](http://www.upload.ee/files/4517930/ver2.7z.html)
 ### Kuvad
 * Pealeht (vaade foorumitest)
-![Lõplik värvitud](http://www.upload.ee/image/4518054/Pealeht.png)
+![Lõplik värvitud](http://www.upload.ee/image/4518057/Pealeht.png)
 * Teemade vaade.
 ![Lõplik](http://www.upload.ee/image/4517962/Foorum.png)
 * Registreerimise vaade
