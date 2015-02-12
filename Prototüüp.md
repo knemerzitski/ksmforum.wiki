@@ -7,3 +7,4 @@
 ![Esimene versioon](http://www.upload.ee/image/4517759/Registreerimine.png)
 * Sisselogimise aken (popup)
 * Vaade teema postitustest
+![Esimene versioon](http://www.upload.ee/image/4517768/Teema_postitus.png)
