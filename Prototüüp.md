@@ -1,5 +1,5 @@
 [Prototüübi juhend](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp)  
-[Tähtsad failid](http://www.upload.ee/files/4517930/ver2.7z.html)
+[Teine versioon](http://www.upload.ee/files/4517930/ver2.7z.html)
 ### Kuvad
 * Pealeht (vaade foorumitest)
 ![Esimene versioon](http://www.upload.ee/image/4517815/Pealeht.png)
