@@ -11,3 +11,5 @@
 ![Esimene versioon](http://www.upload.ee/image/4517781/logi_sisse.png)
 * Vaade teema postitustest
 ![Esimene versioon](http://www.upload.ee/image/4517768/Teema_postitus.png)
+* Vaade Postitusele vastamisest
+![Lõplik](http://www.upload.ee/image/4517953/vastus.png)
