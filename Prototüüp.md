@@ -2,6 +2,7 @@
 ### Kuvad
 * Pealeht (vaade foorumitest)
 * Teemade vaade.
+![Esimene versioon](http://www.upload.ee/image/4517764/Foorum.png)
 * Registreerimise vaade
 ![Esimene versioon](http://www.upload.ee/image/4517759/Registreerimine.png)
 * Sisselogimise aken (popup)
