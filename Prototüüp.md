@@ -6,10 +6,10 @@
 * Teemade vaade.
 ![Lõplik](http://www.upload.ee/image/4517962/Foorum.png)
 * Registreerimise vaade
-![Esimene versioon](http://www.upload.ee/image/4517759/Registreerimine.png)
+![Lõplik värvitud](http://www.upload.ee/image/4518059/Registreerimine.png)
 * Sisselogimise aken (popup)
 ![Lõplik värvitud](http://www.upload.ee/image/4518051/logi_sisse.png)
 * Vaade teema postitustest
-![Esimene versioon](http://www.upload.ee/image/4517768/Teema_postitus.png)
+![Lõplik värvitud](http://www.upload.ee/image/4518061/Teema_postitus.png)
 * Vastamine postitusele
 ![Lõplik](http://www.upload.ee/image/4517953/vastus.png)
