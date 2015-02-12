@@ -1,6 +1,7 @@
 [Prototüübi juhend](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp)
 ### Kuvad
 * Pealeht (vaade foorumitest)
+![Esimene versioon](http://www.upload.ee/image/4517815/Pealeht.png)
 * Teemade vaade.
 ![Esimene versioon](http://www.upload.ee/image/4517764/Foorum.png)
 * Registreerimise vaade
