@@ -3,5 +3,6 @@
 * Pealeht (vaade foorumitest)
 * Teemade vaade.
 * Registreerimise vaade
+![Esimene versioon](http://www.upload.ee/image/4517759/Registreerimine.png)
 * Sisselogimise aken (popup)
 * Vaade teema postitustest
