@@ -4,7 +4,7 @@
 * Pealeht (vaade foorumitest)
 ![Lõplik värvitud](http://www.upload.ee/image/4518057/Pealeht.png)
 * Teemade vaade.
-![Lõplik](http://www.upload.ee/image/4517962/Foorum.png)
+![Lõplik värvitud](http://www.upload.ee/image/4518063/varv1.png)
 * Registreerimise vaade
 ![Lõplik värvitud](http://www.upload.ee/image/4518059/Registreerimine.png)
 * Sisselogimise aken (popup)
@@ -12,4 +12,4 @@
 * Vaade teema postitustest
 ![Lõplik värvitud](http://www.upload.ee/image/4518061/Teema_postitus.png)
 * Vastamine postitusele
-![Lõplik](http://www.upload.ee/image/4517953/vastus.png)
+![Lõplik värvitud](http://www.upload.ee/image/4518070/vastus.png)
