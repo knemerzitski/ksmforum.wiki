@@ -1,7 +1,0 @@
-[Prototüübi juhend](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp)
-Kuvad
-1. Pealeht (vaade foorumitest)
-2. Teemade vaade.
-3. Registreerimise vaade
-4. Sisselogimise aken (popup)
-5. Vaade teema postitustest
