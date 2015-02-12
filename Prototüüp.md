@@ -1,4 +1,4 @@
-[Prototüübi juhend](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp)
+[Prototüübi juhend](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp)  
 [Tähtsad failid](http://www.upload.ee/files/4517821/failid.zip.html)
 ### Kuvad
 * Pealeht (vaade foorumitest)
