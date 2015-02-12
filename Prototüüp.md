@@ -2,13 +2,13 @@
 [Teine versioon](http://www.upload.ee/files/4517930/ver2.7z.html)
 ### Kuvad
 * Pealeht (vaade foorumitest)
-![Esimene versioon](http://www.upload.ee/image/4517815/Pealeht.png)
+![Lõplik](http://www.upload.ee/image/4517955/Pealeht.png)
 * Teemade vaade.
-![Esimene versioon](http://www.upload.ee/image/4517764/Foorum.png)
+![Lõplik](http://www.upload.ee/image/4517962/Foorum.png)
 * Registreerimise vaade
 ![Esimene versioon](http://www.upload.ee/image/4517759/Registreerimine.png)
 * Sisselogimise aken (popup)
-![Esimene versioon](http://www.upload.ee/image/4517781/logi_sisse.png)
+![Lõplik](http://www.upload.ee/image/4517958/logi_sisse.png)
 * Vaade teema postitustest
 ![Esimene versioon](http://www.upload.ee/image/4517768/Teema_postitus.png)
 * Vaade Postitusele vastamisest
