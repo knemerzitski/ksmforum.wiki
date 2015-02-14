@@ -6,8 +6,8 @@ Plaani kohaselt punkte kokku: 46/50
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 
 ### Etapp 1 (1n) 15.02	(2p)
-* [Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
-* [Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2015/vl/spring/Main/Koodirepositoorium) (1p)
+* <s>[Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
+* <s>[Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2015/vl/spring/Main/Koodirepositoorium) (1p)
 
 ### Etapp 2 (2n) 01.03 (2p)
 * [Projektiplaan](https://courses.cs.ut.ee/2015/vl/spring/Main/Projektiplaan) (1p)
