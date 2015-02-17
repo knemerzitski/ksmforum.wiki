@@ -1,12 +1,13 @@
-Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad?  
-Kes tegeleb millega meeskonnas?  
-Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?  
-Kes on projekti juht? Või eksperimenteerite ilma juhita?  
-Kuidas jaotate ülesandeid?  
-Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?  
-Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?  
-Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.  
-Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.  
+Framework on CodeIgniter. Kasutatavad keeled: HTML, CSS, Javascript, PHP, MYSQL.
+
+Kujundusega/view (HTML, CSS) tegeleb Sten. Mihkel tegeleb Javascriptiga (interaktiivsus). Kevin tegeleb PHP ja MYSQL-iga (model ja controller).
+ 
+Tiim on demokraatlik - meil puudub juht.
+
+Igaüks arendab omas kodus. Suhtlemine Skype vahendusel. Kõik panustavad projekti sama palju aega.
 
 Projektiplaani google doc:
 [Link](https://docs.google.com/spreadsheets/d/1uMQtUqnjpyLP4XdSSOqceo3Rqo973cLAIjxl6poJA2w/edit#gid=0)
+
+Aine ülesannete plaan (kuidas saada 50p)
+https://github.com/kekku500/ksmforum/wiki/Aine-%C3%BClesannete-plaan
