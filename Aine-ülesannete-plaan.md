@@ -1,4 +1,4 @@
-Plaani kohaselt punkte kokku: 46/50
+Plaani kohaselt punkte kokku: 51/50
 
 ### Igal etapil (18p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
@@ -35,7 +35,7 @@ Plaani kohaselt punkte kokku: 46/50
 * [Jõudlustestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
 
 ### Etapp 7 (2n) 24.05 (10p)
-* Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas) (1p)
+* Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas) (5p)
 * Veebilehitsejate tugi - toetatud veebilehitsejate versioonid peaksid moodustama vähemalt 60% veebilehitsejate levikust [töölaual](http://www.netmarketshare.com/browser-market-share.aspx?qprid=2&qpcustomd=0) ja [mobiilsetes seadmetes](http://www.netmarketshare.com/browser-market-share.aspx?qprid=2&qpcustomd=1) (2p)
 * Aknasuuruste tugi - Täispunktide saamiseks peab olema veebilehe kujundus dünaamiliselt kohanduv (testime ka [http://browsershots.org/](http://browsershots.org/)) (2p)
 * Veebilehitseja edasi-tagasi nuppude tugi (ka [Javascriptiga uuendatud lehtede korra](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)) (2p)
