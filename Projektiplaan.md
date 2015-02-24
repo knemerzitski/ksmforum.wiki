@@ -1,4 +1,4 @@
-Framework on CodeIgniter. Kasutatavad keeled: HTML, CSS, Javascript, PHP, MYSQL.
+Framework on CodeIgniter. Kasutatavad keeled: HTML, CSS, Javascript, PHP, MySQL.
 
 Kujundusega/view (HTML, CSS) tegeleb Sten. Mihkel tegeleb Javascriptiga (interaktiivsus). Kevin tegeleb PHP ja MYSQL-iga (model ja controller).
  
