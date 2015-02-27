@@ -9,7 +9,7 @@ Plaani kohaselt punkte kokku: 51/50
 * <s>[Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
 * <s>[Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2015/vl/spring/Main/Koodirepositoorium) (1p)
 
-### Etapp 2 (2n) 01.03 (2p)
+### Etapp 2 (2n) 08.03 (2p)
 * [Projektiplaan](https://courses.cs.ut.ee/2015/vl/spring/Main/Projektiplaan) (1p)
 * [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2015/vl/spring/Main/Testkeskkond) (1p)
 
