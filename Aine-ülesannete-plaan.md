@@ -45,7 +45,7 @@ Plaani kohaselt punkte kokku: 51/50
 * [Automaattestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
 * [Jõudlustestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
 
-### Etapp 7 (2n) 24.05 (13p)
+### Etapp 7 (2n) 24.05 (17p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
