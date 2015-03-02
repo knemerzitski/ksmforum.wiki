@@ -27,7 +27,7 @@ Plaani kohaselt punkte kokku: 51/50
 * [Andmete surumine](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine) (1p)
 * [Autentimine](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (1p)
 * [AJAX kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (1p)
-* [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline) (4p)
+* [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline) (1p)
 * [Päringute arvu ja mahu piiramine](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (1p)
 * [AJAX viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (1p)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
