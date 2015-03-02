@@ -11,11 +11,11 @@ Plaani kohaselt punkte kokku: 51/50
 * [Projektiplaan](https://courses.cs.ut.ee/2015/vl/spring/Main/Projektiplaan) (1p)
 * [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2015/vl/spring/Main/Testkeskkond) (1p)
 
-### Etapp 3 (2n) 15.03 (3p) 
+### Etapp 3 (2n) 15.03 (3p)  
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)  
-### Etapp 4 (3n) 05.04 (15p)
+### Etapp 4 (3n) 05.04 (15p)  
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
