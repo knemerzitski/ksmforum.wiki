@@ -1,13 +1,21 @@
-Framework on CodeIgniter. Kasutatavad keeled: HTML, CSS, Javascript, PHP, MySQL.
+### Tehnoloogiad ja kodeerimiskeeled   
+Framework on CodeIgniter.    
+Keeled on HTML, CSS, Javascript, PHP, MySQL.   
+Lisaks on veel jQuery, OAuth2 google-api-php-client.
 
-Kujundusega/view (HTML, CSS) tegeleb Sten. Mihkel tegeleb Javascriptiga (interaktiivsus). Kevin tegeleb PHP ja MYSQL-iga (model ja controller).
+### Meeskonna rollid üldiselt
+Sten vastutab kujunduse eest (pealmiselt HTML, CSS).  
+Mihkel vastutab interaktiivsuse eest (peamiselt Javascript).  
+Kevin vastutab loogika ja andmebaasi eest (peamiselt PHP, MySQL).  
  
-Tiim on demokraatlik - meil puudub juht.
+### Meeskonna kirjeldus
+Meeskond on demokraatlik.
 
+### Meeskonna koostöö
 Igaüks arendab omas kodus. Suhtlemine Skype vahendusel. Kõik panustavad projekti sama palju aega.
 
-Projektiplaani google doc:
-[Link](https://docs.google.com/spreadsheets/d/1uMQtUqnjpyLP4XdSSOqceo3Rqo973cLAIjxl6poJA2w/edit#gid=0)
-
-Aine ülesannete plaan (kuidas saada 50p)
+### Ülesannete ajakava
 [Link](https://github.com/kekku500/ksmforum/wiki/Aine-%C3%BClesannete-plaan)
+
+Projektiplaani google doc:
+[Link](https://docs.google.com/spreadsheets/d/1uMQtUqnjpyLP4XdSSOqceo3Rqo973cLAIjxl6poJA2w)
