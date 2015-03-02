@@ -1,20 +1,24 @@
 Plaani kohaselt punkte kokku: 51/50
 
-### Igal etapil (18p)
-* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
-* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
-* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
-
 ### Etapp 1 (1n) 15.02	(2p)
 * <s>[Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
 * <s>[Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2015/vl/spring/Main/Koodirepositoorium) (1p)
 
 ### Etapp 2 (2n) 08.03 (2p)
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 * [Projektiplaan](https://courses.cs.ut.ee/2015/vl/spring/Main/Projektiplaan) (1p)
 * [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2015/vl/spring/Main/Testkeskkond) (1p)
 
 ### Etapp 3 (2n) 15.03	 
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 ### Etapp 4 (3n) 05.04 (12p)
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 * [Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (1p)
 * [Andmebaasi andmete esitamine](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (1p)
 * [Agregeeritud andmete esitamine](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (1p)
@@ -30,11 +34,20 @@ Plaani kohaselt punkte kokku: 51/50
 
 
 ### Etapp 5 (3n) 26.04	 
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 ### Etapp 6 (2n) 10.05 (2p)
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 * [Automaattestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
 * [Jõudlustestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
 
 ### Etapp 7 (2n) 24.05 (10p)
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 * Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas) (5p)
 * Veebilehitsejate tugi - toetatud veebilehitsejate versioonid peaksid moodustama vähemalt 60% veebilehitsejate levikust [töölaual](http://www.netmarketshare.com/browser-market-share.aspx?qprid=2&qpcustomd=0) ja [mobiilsetes seadmetes](http://www.netmarketshare.com/browser-market-share.aspx?qprid=2&qpcustomd=1) (2p)
 * Aknasuuruste tugi - Täispunktide saamiseks peab olema veebilehe kujundus dünaamiliselt kohanduv (testime ka [http://browsershots.org/](http://browsershots.org/)) (2p)
