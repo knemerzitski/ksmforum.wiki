@@ -9,7 +9,7 @@ Plaani kohaselt punkte kokku: 50/50
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/ea)
 * 5.6 [Projektiplaan](https://courses.cs.ut.ee/2015/vl/spring/Main/Projektiplaan) (1p)
-* 5.3[Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2015/vl/spring/Main/Testkeskkond) (1p)
+* 5.3 [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2015/vl/spring/Main/Testkeskkond) (1p)
 
 ### Etapp 3 (2n) 15.03 (3p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p/ea)
