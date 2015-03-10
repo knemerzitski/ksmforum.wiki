@@ -1,4 +1,4 @@
-Plaani kohaselt punkte kokku: 50+2.8/50  
+Plaani kohaselt punkte kokku: 50+2.8/50+1  
 Punkte hetkel: 2/2  
 
 ### Etapp 1 (1n) 15.02	(2p)
