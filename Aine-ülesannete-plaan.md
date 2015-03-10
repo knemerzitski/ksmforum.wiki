@@ -5,7 +5,7 @@ Punkte hetkel: 2/2
 * 5.5 <s>[Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
 * 5.4 <s>[Rakenduse koodirepositooriumi üles seadmine](https://courses.cs.ut.ee/2015/vl/spring/Main/Koodirepositoorium) (1p)
 
-### Etapp 2 (2n) 08.03 (5+7+2.8 p)
+### Etapp 2 (2n) 08.03 (5+7+2.8+1 p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
@@ -18,6 +18,7 @@ Punkte hetkel: 2/2
 * 2.1 [Autentimine](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (1.4p)
 * 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1.4p)
 * 4.1 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (1.4p)
+* 5.1 Esitluse eest +1p
 
 ### Etapp 3 (2n) 22.03 (3p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
