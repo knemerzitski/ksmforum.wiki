@@ -18,7 +18,7 @@ Punkte hetkel: 2/2
 * 2.1 [Autentimine](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (1.4p)
 * 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1.4p)
 * 4.1 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (1.4p)
-* 5.1 Esitluse eest +1p
+* Esitluse eest +1p
 
 ### Etapp 3 (2n) 22.03 (3p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
