@@ -1,5 +1,5 @@
 Plaani kohaselt punkte kokku: (50+2.8+1)/50  
-Punkte hetkel: 2/2  
+Punkte hetkel: 17.8/17.8
 
 ### Etapp 1 (1n) 15.02	(2p)
 * 5.5 <s>[Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
