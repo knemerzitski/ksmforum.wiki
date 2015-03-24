@@ -25,7 +25,7 @@ Punkte hetkel: 17.8/17.8
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)  
 
-### Etapp 4 (3n) 05.04 (15-7 p)  
+### Etapp 4 (2n) 05.04 (15-7 p)  
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
