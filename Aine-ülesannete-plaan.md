@@ -1,4 +1,4 @@
-Plaani kohaselt punkte kokku: (50+2.8+1)/50  
+Plaani kohaselt punkte kokku: (50+2.8+1+1)/50  
 Punkte hetkel: 20.8/20.8
 
 ### Etapp 1 (1n) 15.02	(2p)
@@ -25,7 +25,7 @@ Punkte hetkel: 20.8/20.8
 * <s> [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * <s> Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)  
 
-### Etapp 4 (2n) 05.04 (15-7 p)  
+### Etapp 4 (2n) 05.04 (15-7+1 p)  
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
