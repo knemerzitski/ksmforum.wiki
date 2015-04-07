@@ -18,7 +18,7 @@ Punkte hetkel: 20.8/20.8
 * 2.1 <s>[Autentimine](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (1.4p)
 * 3.2 <s>Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1.4p)
 * 4.1 <s>Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (1.4p)
-* Esitluse eest +1p
+* Esitluse eest (1p)
 
 ### Etapp 3 (2n) 22.03 (3p)
 * <s> [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
@@ -34,6 +34,7 @@ Punkte hetkel: 20.8/20.8
 * 2.3 [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline) (1p)
 * 2.4 [Päringute arvu ja mahu piiramine](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (1p)
 * 3.1 [AJAX viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (1p)
+* Esitluse eest (1p)
 
 ### Etapp 5 (3n) 26.04 (3p)  
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
