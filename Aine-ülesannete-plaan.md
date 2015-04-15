@@ -36,17 +36,18 @@ Punkte hetkel: 29.8/29.8
 * 3.1 [AJAX viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (1p)
 * Esitluse eest (1p)
 
-### Etapp 5 (3n) 26.04 (3p)  
+### Etapp 5 (3n) 26.04 (3+2+0.4p)  
+* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
+* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
+* 5.1 [Automaattestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1.2p)
+* 5.2 [Jõudlustestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1.2p)
+
+### Etapp 6 (2n) 10.05 (5-2p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
 
-### Etapp 6 (2n) 10.05 (5p)
-* [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
-* [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
-* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
-* 5.1 [Automaattestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
-* 5.2 [Jõudlustestid](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) (1p)
 
 ### Etapp 7 (2n) 24.05 (17p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
