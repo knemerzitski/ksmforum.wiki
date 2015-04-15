@@ -14,4 +14,6 @@ Vigu päringutes ei tekkinud (error 404 jne).
 
 ![Pilt3](https://raw.githubusercontent.com/kekku500/ksmforum/master/testing/j%C3%B5udlustestid/loadimpact2.png)
 
+Virtuaalkasutajate arvu järjest tõsteti kuni 50-ni. Test kestis 5 minutit.
+
 Teatud hetkel veebiserver enam andmebaasi ligi ei pääsenud ning foorumis ringi liikuda ei saanud. Kõik, mis andmebaasiga kokku ei puutunud, oli kogu testi vältel kättesaadav.
