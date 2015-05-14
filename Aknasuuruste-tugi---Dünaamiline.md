@@ -1,0 +1,1 @@
+Veebilehe dünaamiliseks tegemiseks on kasutatud Bootstrapi ja meta andmetes on määratud viewport.
