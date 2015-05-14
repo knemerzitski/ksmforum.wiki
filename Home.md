@@ -11,3 +11,4 @@ http://ksm.cs.ut.ee
 * [4. Etapp](https://github.com/kekku500/ksmforum/wiki/4.-Etapp)  
 * [5. Etapp](https://github.com/kekku500/ksmforum/wiki/5.-Etapp)  
 * [6. Etapp](https://github.com/kekku500/ksmforum/wiki/6.-Etapp)  
+* [7. Etapp](https://github.com/kekku500/ksmforum/wiki/7.-Etapp)  
