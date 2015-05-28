@@ -1,5 +1,5 @@
-Plaani kohaselt punkte kokku: (50+2.8+1+1)/50  
-Punkte hetkel: 35.2/35.2
+Plaani kohaselt punkte kokku: (50+2.8+1+1+0.5)/50  
+Punkte hetkel: 55,8
 
 ### Etapp 1 (1n) 15.02	(2p)
 * 5.5 [Prototüüp](https://courses.cs.ut.ee/2015/vl/spring/Main/Protot%C3%BC%C3%BCp) (1p)
@@ -49,7 +49,7 @@ Punkte hetkel: 35.2/35.2
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
 
 
-### Etapp 7 (2n) 24.05 (17p)
+### Etapp 7 (2n) 24.05 (17 + 0.5p)
 * [(X)HTML kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * [CSS kehtivus](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus) (1p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p)
@@ -60,3 +60,4 @@ Punkte hetkel: 35.2/35.2
 * [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API) (1p)
 * [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API) (1p)
 * Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka [Javascriptita](https://courses.cs.ut.ee/2015/vl/spring/Main/Noscript) (käitumine võib erineda javascripti toe korral käitumisest) (1p)
+Esitluse eest (0.5p)
