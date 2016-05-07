@@ -14,7 +14,7 @@ Vigu päringutes ei tekkinud (error 404 jne).
 
 ##### Online stress test - loadimpact.com
 ![Pilt2](https://raw.githubusercontent.com/kekku500/ksmforum/master/testing/j%C3%B5udlustestid/loadimpact1.png)
-
+Eirik on pede
 ![Pilt3](https://raw.githubusercontent.com/kekku500/ksmforum/master/testing/j%C3%B5udlustestid/loadimpact2.png)
 
 Virtuaalkasutajate arvu järjest tõsteti kuni 50-ni. Test kestis 5 minutit.
